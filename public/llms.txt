@@ -1,0 +1,52 @@
+# MarketIQ by TechVision
+
+> MarketIQ is a marketing analytics platform with ad fraud protection built in. It brings Meta (Facebook and Instagram), Google Ads, TikTok and Google Analytics 4 data into one view, scores paid traffic against 19 fraud rules, shows the spend at risk, watches for brand abuse, and turns alerts into actions a team can approve. TechVision is the software company that builds it.
+
+Key facts:
+
+- Who it is for: advertisers, brands and agencies that buy paid media on Meta, Google and TikTok, with a focus on the UAE, Saudi Arabia and the wider GCC.
+- Four parts: Measure (dashboards and 14 reports), Act (KPI, rule, fraud and system alerts with recommended actions), Protect (fraud detection and brand protection) and Advise (AI assistant, forecasting and recommendations).
+- Fraud: general invalid traffic (GIVT) and sophisticated invalid traffic (SIVT), bot activity and the money affected. Findings are flagged for review, not presented as proven fraud.
+- Brand protection: lookalike and typosquat domains, and ads or results using a brand's name in search.
+- Control: a person approves or dismisses each recommended action. On the Professional Pro plan, trusted rules can run automatically.
+- Setup: customers invite MarketIQ from each ad platform's own access settings, with no code to install.
+- Hosting: Microsoft Azure.
+- Pricing: Basic $149, Professional $499 and Professional Pro $1,199 a month, or two months free with annual billing. Prices are also shown in AED. Fraud protection is in every plan. 14-day free trial on Basic and Professional. Enterprise on request.
+- Contact: hello@techvision.com.bd, or book a demo at https://www.techvision.com.bd/contact
+
+## Platform
+
+- [Platform overview](https://www.techvision.com.bd/platform): the four parts on one data layer
+- [Measure](https://www.techvision.com.bd/platform-measure), [Act](https://www.techvision.com.bd/platform-act), [Protect](https://www.techvision.com.bd/platform-protect), [Advise](https://www.techvision.com.bd/platform-advise)
+- Features: [Executive Overview](https://www.techvision.com.bd/features-executive-overview), [Performance Analytics](https://www.techvision.com.bd/features-performance-analytics), [Action Center](https://www.techvision.com.bd/features-action-center), [Monitoring and Rules](https://www.techvision.com.bd/features-monitoring-rules), [AI Assistant](https://www.techvision.com.bd/features-ai-assistant), [Insights](https://www.techvision.com.bd/features-insights), [Reports](https://www.techvision.com.bd/features-reports)
+- [Integrations](https://www.techvision.com.bd/integrations): Meta, Google Ads, TikTok, GA4
+- [Pricing](https://www.techvision.com.bd/pricing): plans, limits and add-ons
+- [How it works](https://www.techvision.com.bd/how-it-works): setup steps and where to add MarketIQ on each ad platform
+- [Trust](https://www.techvision.com.bd/trust): access, approvals, records, roles and hosting
+
+## Ad fraud and brand protection
+
+- [Ad fraud protection](https://www.techvision.com.bd/ad-fraud), [Invalid traffic and bots](https://www.techvision.com.bd/ad-fraud-invalid-traffic), [Click fraud](https://www.techvision.com.bd/ad-fraud-click-fraud), [Fraud impact](https://www.techvision.com.bd/ad-fraud-fraud-impact)
+- [Brand protection](https://www.techvision.com.bd/brand-protection)
+- [Ad fraud in the GCC](https://www.techvision.com.bd/ad-fraud-gcc): research figures for the UAE and Saudi Arabia, and a checklist
+
+## Guides
+
+- [What is invalid traffic (IVT)?](https://www.techvision.com.bd/guides/invalid-traffic): definition, GIVT vs SIVT, rates by platform (Lunio 2026 data) and what it costs
+- [How to check your Google Ads, Meta and TikTok clicks for invalid traffic](https://www.techvision.com.bd/guides/check-ad-clicks)
+- [Ad fraud measures explained](https://www.techvision.com.bd/guides/ad-fraud-measures): IVT rate, spend at risk and a worked example
+- [Fraud waste calculator](https://www.techvision.com.bd/resources) and [Glossary](https://www.techvision.com.bd/glossary)
+
+## Solutions and comparisons
+
+- For [agencies](https://www.techvision.com.bd/solutions-agencies), [CMOs](https://www.techvision.com.bd/solutions-cmo), [performance marketers](https://www.techvision.com.bd/solutions-performance-marketers), [brand and legal teams](https://www.techvision.com.bd/solutions-brand-legal)
+- Compared with [reporting dashboards](https://www.techvision.com.bd/compare-reporting-dashboards), [data connectors](https://www.techvision.com.bd/compare-data-connectors), [ad automation tools](https://www.techvision.com.bd/compare-ad-automation), [standalone fraud tools](https://www.techvision.com.bd/compare-fraud-tools)
+
+## Company
+
+- [About TechVision](https://www.techvision.com.bd/about), [Contact](https://www.techvision.com.bd/contact)
+
+## Optional
+
+- [Privacy policy](https://www.techvision.com.bd/privacy)
+- [Terms of use](https://www.techvision.com.bd/terms)

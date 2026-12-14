@@ -1,0 +1,24 @@
+# TechVision / MarketIQ
+# Search engines and AI assistants are welcome to read and cite this site.
+
+User-agent: *
+# Content Signals: this content may be used for search results, AI answers
+# (ai-input) and AI training. See https://contentsignals.org
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+
+# AI search and assistant crawlers, listed so the choice is explicit.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://www.techvision.com.bd/sitemap.xml

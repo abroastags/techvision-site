@@ -1,55 +1,34 @@
-# TechVision marketing site
+# TechVision website: MarketIQ by TechVision
 
-Marketing site for **TechVision** — a Dhaka-based software firm building mission-critical systems for governments, banks, utilities, hospitals, and major sports franchises.
+All pages and content from the Nexora Labs (Advision) site, rebranded to TechVision and MarketIQ,
+in TechVision's design (signal blue, navy, paper, Geist) with a light/dark toggle in the header.
+Light mode is the default; the visitor's choice is remembered in the browser.
 
-> Built like a city runs on it.
-> On time, on budget, and still running ten years later.
+Logo: 01 Keystone (from "TechVision Logo Options — Futuristic").
 
-## Two builds in one repo
+## Run it locally
+Double-click `start-local.bat`, or in a terminal in this folder:
 
-| Path | What it is | How to run |
-|---|---|---|
-| `src/`, `index.html`, `vite.config.js` | React + Vite app with hot reload | `npm install && npm run dev` |
-| `html/index.html` | Standalone CDN-React build, no build step | Serve repo root with `npx serve .` then open `/html/` |
+    npm install
+    npm run dev        # http://localhost:5190
 
-Both render the same site and share the same design tokens (`src/styles/tokens.css` ↔ `html/tokens.css`).
+## Production build
+    npm run build      # writes dist/
+    npm run preview    # http://localhost:4190
 
-## Project structure
+## Pricing on the live site
+The pricing page and all prices stay in the source, but the live build leaves them out until BDT prices are ready:
+`pricing.html` is not built, links to it are removed, price mentions on other pages are replaced, and the pricing
+entries are dropped from `sitemap.xml` and `llms.txt`. See `live-build.js`; set `SHOW_PRICING = true` to bring it back.
 
-```
-techvision-site/
-├── index.html              ← Vite entry
-├── package.json
-├── vite.config.js
-├── public/assets/          ← brand logos (PNG)
-├── src/
-│   ├── main.jsx, App.jsx
-│   ├── styles/
-│   │   ├── tokens.css      ← design tokens (colors, type, spacing, shadows)
-│   │   └── marketing.css   ← component styles
-│   └── components/
-│       ├── Header.jsx, Hero.jsx, StatusTicker.jsx
-│       ├── WorkGrid.jsx, CaseCard.jsx
-│       ├── Capabilities.jsx, ThreeAm.jsx, ProofRow.jsx
-│       └── ContactBlock.jsx, Footer.jsx
-└── html/                   ← standalone copy
-    ├── index.html
-    ├── tokens.css
-    └── marketing.css
-```
+## Deploying
+Vercel project `techvision-site` (team TechVision) builds every push: other branches get a preview URL,
+`main` goes to production.
 
-## Brand essentials
-
-- **Colors** — `--tv-blue #1B4FB0`, `--tv-navy #0F172A`, `--tv-paper #F6F4EF`, `--tv-action #2D5394`
-- **Type** — Geist (sans + mono) via Google Fonts
-- **Voice** — confident, specific, never boastful. Sentence case. No emoji. Every claim backed by a named project.
-
-See `src/styles/tokens.css` for the full token system.
-
-## Editing
-
-The Vite dev server has hot module reload — edit any file under `src/` and the browser refreshes instantly. Change `tokens.css` once and the new color/font/spacing propagates everywhere.
-
-## Origin
-
-Generated from a TechVision design-system handoff bundle exported from Claude Design (`claude.ai/design`). The original design package is preserved in spirit; this repo is the production-ready implementation.
+## Before going live
+- Forms: set a Web3Forms access key for hello@techvision.com.bd (replace NX_FORM_KEY in the pages).
+  Until then the visitor's email app opens, addressed to hello@techvision.com.bd.
+- Domain assumed: www.techvision.com.bd (canonical links, sitemap, robots, llms.txt).
+- No TechVision LinkedIn link yet; the Nexora one was removed.
+- Figures in product screens are illustrative.
+- The original Nexora site in D:\TechVision\nexora website is untouched.
